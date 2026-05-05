@@ -18,9 +18,9 @@ export function Preloader() {
       initial={{ opacity: 1 }}
       animate={{ opacity: 0 }}
       transition={{ delay: 2.5, duration: 1 }}
-      className="fixed inset-0 z-[9999] bg-[#0A0A0A] flex items-center justify-center pointer-events-none"
+      className="fixed inset-0 z-[9999] bg-[#0A0A0A] flex flex-col items-center justify-center pointer-events-none"
     >
-      <div className="overflow-hidden">
+      <div className="overflow-hidden relative pb-4 md:pb-6">
         <motion.h1 
           initial={{ y: "100%" }}
           animate={{ y: 0 }}
@@ -29,13 +29,13 @@ export function Preloader() {
         >
           ATELIER OBSIDIAN
         </motion.h1>
+        <motion.div 
+          initial={{ scaleX: 0 }}
+          animate={{ scaleX: 1 }}
+          transition={{ delay: 1, duration: 1.5, ease: [0.16, 1, 0.3, 1] }}
+          className="absolute bottom-0 left-0 w-full h-[1px] bg-[#C9A86A] origin-left"
+        />
       </div>
-      <motion.div 
-        initial={{ scaleX: 0 }}
-        animate={{ scaleX: 1 }}
-        transition={{ delay: 1, duration: 1.5, ease: [0.16, 1, 0.3, 1] }}
-        className="absolute top-1/2 left-[10%] right-[10%] md:left-[25%] md:right-[25%] h-[1px] bg-[#C9A86A] transform -translate-y-1/2 origin-left mix-blend-difference"
-      />
     </motion.div>
   );
 }

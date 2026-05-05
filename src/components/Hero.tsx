@@ -49,15 +49,17 @@ export function Hero() {
             className="font-serif text-5xl md:text-8xl lg:text-[140px] leading-[0.9] tracking-tight mb-6"
           >
             Мебель, которую<br/>
-            <span className="italic font-light">невозможно</span> купить<br/>
+            <span className="italic font-light relative inline-block pb-1 md:pb-3">
+              невозможно
+              <motion.span 
+                initial={{ scaleX: 0 }}
+                animate={{ scaleX: 1 }}
+                transition={{ delay: 2.5, duration: 1, ease: [0.16, 1, 0.3, 1] }}
+                className="absolute left-0 bottom-0 w-full h-[2px] bg-[#C9A86A] origin-left"
+              />
+            </span> купить<br/>
             случайно
           </motion.h1>
-          <motion.div
-            initial={{ width: 0 }}
-            animate={{ width: "100px" }}
-            transition={{ delay: 1.5, duration: 1 }}
-            className="h-[1px] bg-[#C9A86A] mt-8"
-          />
         </div>
 
         <motion.div 
