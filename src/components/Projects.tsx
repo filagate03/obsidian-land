@@ -1,9 +1,8 @@
 import { motion } from "framer-motion";
-import projectImage2 from "../assets/images/regenerated_image_1777986270816.png";
 
 const projects = [
   { img: "https://images.unsplash.com/photo-1600607686527-6fb886090705?q=80&w=2669&auto=format&fit=crop", title: "Villa M", location: "Como", year: "2025" },
-  { img: projectImage2, title: "Penthouse O", location: "Moscow", year: "2024" },
+  { img: "https://images.unsplash.com/photo-1600210491369-e753d80a41f3?q=80&w=2574&auto=format&fit=crop", title: "Penthouse O", location: "Moscow", year: "2024" },
   { img: "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?q=80&w=2670&auto=format&fit=crop", title: "Chalet N", location: "Courchevel", year: "2026" }
 ];
 
